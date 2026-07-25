@@ -1,0 +1,4 @@
+interface:
+  display_name: "T3 Theme Builder"
+  short_description: "Build deep visual themes for T3 Code"
+  default_prompt: "Use $build-t3-theme to turn my reference folder into a T3 Code theme."

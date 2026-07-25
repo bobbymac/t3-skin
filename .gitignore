@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.t3theme.zip
+.DS_Store
+tmp/

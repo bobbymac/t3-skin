@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "tactical-command",
+  "name": "Tactical Command",
+  "version": "1.0.0",
+  "description": "An original field-operations interface with phosphor-lime telemetry and rugged dark surfaces.",
+  "modes": ["dark"],
+  "defaultMode": "dark",
+  "tokens": {
+    "dark": {
+      "background": "#090c0a",
+      "foreground": "#edf3e8",
+      "card": "#101510",
+      "cardForeground": "#edf3e8",
+      "popover": "#141a14",
+      "popoverForeground": "#edf3e8",
+      "primary": "#c9ff3d",
+      "primaryForeground": "#101500",
+      "secondary": "#20281e",
+      "secondaryForeground": "#edf3e8",
+      "muted": "#181f18",
+      "mutedForeground": "#aab5a4",
+      "accent": "#2d3828",
+      "accentForeground": "#f4ffe7",
+      "destructive": "#a92d2a",
+      "destructiveForeground": "#fff7f6",
+      "border": "#34402f",
+      "input": "#414f3a",
+      "ring": "#c9ff3d",
+      "info": "#58baff",
+      "infoForeground": "#c2e7ff",
+      "success": "#72e28a",
+      "successForeground": "#c4f8ce",
+      "warning": "#ffca4a",
+      "warningForeground": "#ffe6a8"
+    }
+  },
+  "typography": {
+    "sans": "\"Arial Narrow\", \"Bahnschrift Condensed\", \"Segoe UI\", sans-serif",
+    "mono": "\"Cascadia Mono\", Consolas, monospace"
+  },
+  "shape": {
+    "radius": "0.25rem",
+    "density": "compact"
+  },
+  "assets": {
+    "sidebarBackdrop": "assets/tactical-backdrop.png"
+  },
+  "iconOverrides": {}
+}

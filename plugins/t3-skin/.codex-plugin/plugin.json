@@ -1,0 +1,28 @@
+{
+  "name": "t3-skin",
+  "version": "0.1.0",
+  "description": "Turn reference folders and public URLs into deep, portable T3 Code themes and Windows builds.",
+  "author": {
+    "name": "Bobby Mac",
+    "url": "https://github.com/bobbymac"
+  },
+  "homepage": "https://github.com/bobbymac/t3-skin",
+  "repository": "https://github.com/bobbymac/t3-skin",
+  "license": "MIT",
+  "keywords": ["t3-code", "themes", "reskin", "windows", "design"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "T3 Skin",
+    "shortDescription": "Build complete visual themes for T3 Code.",
+    "longDescription": "Analyze an asset folder and public references, propose a visual direction, generate missing artwork, build a validated T3 Code theme pack, and prepare an isolated Windows desktop build.",
+    "developerName": "Bobby Mac",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Turn my reference folder into a T3 Code theme.",
+      "Validate and package this T3 Code theme.",
+      "Sync my themed T3 Code mirror with upstream."
+    ],
+    "brandColor": "#C9FF3D"
+  }
+}
