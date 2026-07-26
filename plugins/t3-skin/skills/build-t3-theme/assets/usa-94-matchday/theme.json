@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "usa-94-matchday",
+  "name": "USA '94 Matchday",
+  "version": "1.0.0",
+  "description": "An original floodlit 1990s American soccer broadcast theme with ticket-print texture and matchday color.",
+  "modes": ["dark"],
+  "defaultMode": "dark",
+  "tokens": {
+    "dark": {
+      "background": "#07162f",
+      "foreground": "#f6f0dc",
+      "card": "#0d2142",
+      "cardForeground": "#f6f0dc",
+      "popover": "#11294e",
+      "popoverForeground": "#f6f0dc",
+      "primary": "#f03a32",
+      "primaryForeground": "#07162f",
+      "secondary": "#173866",
+      "secondaryForeground": "#f6f0dc",
+      "muted": "#132d52",
+      "mutedForeground": "#bdc8d8",
+      "accent": "#185ac5",
+      "accentForeground": "#ffffff",
+      "destructive": "#c92f2b",
+      "destructiveForeground": "#ffffff",
+      "border": "#42658f",
+      "input": "#57789f",
+      "ring": "#ffd447",
+      "info": "#5eb7ff",
+      "infoForeground": "#d9efff",
+      "success": "#38a76a",
+      "successForeground": "#d8f8e5",
+      "warning": "#d4a900",
+      "warningForeground": "#fff2b8"
+    }
+  },
+  "typography": {
+    "sans": "\"Arial Narrow\", \"Franklin Gothic Medium\", \"Bahnschrift Condensed\", \"Segoe UI\", sans-serif",
+    "mono": "\"Cascadia Mono\", Consolas, monospace"
+  },
+  "shape": {
+    "radius": "0.25rem",
+    "density": "comfortable"
+  },
+  "assets": {
+    "sidebarBackdrop": "assets/stadium-night.png",
+    "emptyState": "assets/goal-flight.png"
+  },
+  "iconOverrides": {}
+}

@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "plugins/t3-skin/skills/build-t3-theme"
 SCRIPTS = SKILL / "scripts"
 FIXTURE = SKILL / "assets/tactical-command"
+USA_94_FIXTURE = SKILL / "assets/usa-94-matchday"
 
 
 class ThemeScriptTests(unittest.TestCase):
@@ -26,6 +27,13 @@ class ThemeScriptTests(unittest.TestCase):
     def test_tactical_fixture_is_valid(self) -> None:
         result = self.run_script(
             "validate_theme_pack.py", str(FIXTURE), "--json"
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertTrue(json.loads(result.stdout)["valid"])
+
+    def test_usa_94_fixture_is_valid(self) -> None:
+        result = self.run_script(
+            "validate_theme_pack.py", str(USA_94_FIXTURE), "--json"
         )
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertTrue(json.loads(result.stdout)["valid"])
